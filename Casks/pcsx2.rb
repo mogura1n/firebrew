@@ -1,7 +1,7 @@
 cask "pcsx2" do
 
-  version "2.9.217"
-  sha256 "6967c299fd7efec25df12b6e8a250a9658d0713cd0ae90765e3f45e9ca2096f0"
+  version "2.9.219"
+  sha256 "1137f58a201f1a81b669031fa71b21ba383296f74ab27cc1a901756464d8a574"
 
   url "https://github.com/PCSX2/pcsx2/releases/download/v#{version}/pcsx2-v#{version}-macos-Qt.tar.xz",
     verified: "https://github.com/PCSX2/pcsx2/releases/download"
