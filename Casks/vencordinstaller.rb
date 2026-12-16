@@ -1,6 +1,6 @@
 cask "vencordinstaller" do
-  version "1.5.2"
-  sha256 "63c8ecf4df50450778940a66d4636819eb68d31ff1f241fe411a403af1ba191b"
+  version "1.5.3"
+  sha256 "ceb72cb9944b624419d589cf9473804b505d6174df9f6140896cab5631f75676"
   url "https://github.com/Vencord/Installer/releases/download/v#{version}/VencordInstaller.MacOS.zip"
   name "VencordInstaller"
   desc "A cross platform app for installing Vencord"
